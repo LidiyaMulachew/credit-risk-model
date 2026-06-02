@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Acer/Documents/credit-risk-model/mlruns/1/models/m-fb94ec0085d84a50a0d2d42ef04003ae/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-fb94ec0085d84a50a0d2d42ef04003ae
+model_size_bytes: 982
+model_uuid: m-fb94ec0085d84a50a0d2d42ef04003ae
+prompts: null
+run_id: 8d63d1dfdd294c27bd041d24cc9c7d0b
+utc_time_created: '2026-06-02 08:48:57.880014'
